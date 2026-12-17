@@ -21,7 +21,7 @@ tecla antes de `--ms` milisegundos (default **100**), lo descarta junto con su "
 ## Uso rápido
 
 ```sh
-git clone https://github.com/USUARIO/rdebounce.git
+git clone https://github.com/santiagoospy/rdebounce.git
 cd rdebounce
 make
 ./rdebounce --verbose
