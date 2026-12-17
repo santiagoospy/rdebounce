@@ -27,7 +27,7 @@ make
 ./rdebounce --verbose
 ```
 
-La primera vez macOS pide permisos. En **Ajustes del Sistema > Privacidad y seguridad** activa
+La primera vez macOS pide permisos. En **Ajustes/Preferencias del Sistema > Privacidad y seguridad** activa
 **Accesibilidad** y **Monitorización de entrada** para la Terminal (o el binario) y vuelve a correrlo.
 
 ### Opciones
